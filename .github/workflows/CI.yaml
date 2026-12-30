@@ -36,7 +36,7 @@ jobs:
         with:
           reviewdog_version: latest
       - name: Run reviewdog with eslint
-        uses: mongolyy/reviewdog-action-biome@c49bee54c1f87e4be32446ae3deca3a186b88a3a # v2.11.2
+        uses: mongolyy/reviewdog-action-biome@301ea60401f6d7ae0a28445ad4c9a43a4dcbd809 # v2.15.0
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           filter_mode: diff_context
