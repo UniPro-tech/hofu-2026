@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.1.2](https://github.com/UniPro-tech/hofu-2026/compare/v1.1.1...v1.1.2) (2026-12-31)
+
+
+### Bug Fixes
+
+* update worklofw ([fd40b88](https://github.com/UniPro-tech/hofu-2026/commit/fd40b88406bac1a579d517074b4767df556980ef))
+
 ## [1.1.1](https://github.com/UniPro-tech/hofu-2026/compare/v1.1.0...v1.1.1) (2026-12-31)
 
 
