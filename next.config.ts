@@ -4,7 +4,7 @@ const nextConfig: NextConfig = {
   /* config options here */
   reactCompiler: true,
   output: "standalone",
-  basePath: "/2026"
+  basePath: "/2026",
 };
 
 export default nextConfig;
