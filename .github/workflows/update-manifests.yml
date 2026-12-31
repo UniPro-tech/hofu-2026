@@ -39,7 +39,7 @@ jobs:
     name: Update Kubernetes Manifests
     needs: extract-version
     if: ${{ needs.extract-version.outputs.version != '' }}
-    uses: UniPro-tech/manifests/.github/workflows/update-image-digest.yaml@a5557e37c98f6932b054761b21f376349d809f3e
+    uses: UniPro-tech/manifests/.github/workflows/update-image-digest.yaml@fa2347caa176da022ef736de170bd542b9457844
     with:
       kustomization: applications/hofu-site/2026/kustomization.yaml
       image: registry.uniproject.jp/official/hofu-2026
