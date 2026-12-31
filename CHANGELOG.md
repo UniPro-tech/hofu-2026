@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.1.3](https://github.com/UniPro-tech/hofu-2026/compare/v1.1.2...v1.1.3) (2026-12-31)
+
+
+### Bug Fixes
+
+* Add basePath configuration to next.config.ts ([dc89051](https://github.com/UniPro-tech/hofu-2026/commit/dc89051d0fd9db6ad75f05c2bcf3608ef9604216))
+
 ## [1.1.2](https://github.com/UniPro-tech/hofu-2026/compare/v1.1.1...v1.1.2) (2026-12-31)
 
 
