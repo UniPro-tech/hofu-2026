@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.1.4](https://github.com/UniPro-tech/hofu-2026/compare/v1.1.3...v1.1.4) (2026-12-31)
+
+
+### Bug Fixes
+
+* deps prisma@7 ([cedce86](https://github.com/UniPro-tech/hofu-2026/commit/cedce86cc8c7ffc2062e43ba6f6bf7df8d0d8fc5))
+
 ## [1.1.3](https://github.com/UniPro-tech/hofu-2026/compare/v1.1.2...v1.1.3) (2026-12-31)
 
 
