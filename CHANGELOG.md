@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.1.6](https://github.com/UniPro-tech/hofu-2026/compare/v1.1.5...v1.1.6) (2026-12-31)
+
+
+### Bug Fixes
+
+* Refactor code structure for improved readability and maintainability ([19d614c](https://github.com/UniPro-tech/hofu-2026/commit/19d614c9e94f110a22be9628c2289489bf04e7eb))
+
 ## [1.1.5](https://github.com/UniPro-tech/hofu-2026/compare/v1.1.4...v1.1.5) (2026-12-31)
 
 
