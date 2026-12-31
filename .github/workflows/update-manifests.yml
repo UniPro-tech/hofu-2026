@@ -1,0 +1,50 @@
+name: Update Kubernetes Manifests
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  wait-workflow:
+    name: Wait workflow
+    uses: UniPro-tech/manifests/.github/workflows/wait-workflow.yaml@5d157108f538f6996c2c57e1bc3e905827e8592f
+    with:
+      wait-workflow: release-please.yml
+
+  get-tags:
+    name: Get tags
+    needs: wait-workflow
+    uses: UniPro-tech/manifests/.github/workflows/get-tag.yaml@7934b4f51e5c27d6caa9cf7834bdd567eb2efc70
+
+  extract-version:
+    name: Extract version
+    runs-on: ubuntu-latest
+    needs: get-tags
+    outputs:
+      version: ${{ steps.extract-version.outputs.version }}
+    steps:
+      - name: Extract version
+        id: extract-version
+        shell: bash
+        env:
+          TAG: ${{ needs.get-tags.outputs.tags }}
+        run: |
+          set -euo pipefail
+
+          VERSION="${TAG#v}"
+          echo "version=$VERSION" >> "$GITHUB_OUTPUT"
+
+  update-manifest:
+    name: Update Kubernetes Manifests
+    needs: extract-version
+    if: ${{ needs.extract-version.outputs.version != '' }}
+    uses: UniPro-tech/manifests/.github/workflows/update-image-digest.yaml@a5557e37c98f6932b054761b21f376349d809f3e
+    with:
+      kustomization: applications/hofu-site/2026/kustomization.yaml
+      image: registry.uniproject.jp/official/hofu-2026
+      tag: ${{ needs.extract-version.outputs.version }}
+      build-workflow: docker-build.yml
+      build-initial-delay: 180
+      build-poll-interval: 20
+      build-timeout: 600
