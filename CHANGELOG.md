@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.1.7](https://github.com/UniPro-tech/hofu-2026/compare/v1.1.6...v1.1.7) (2026-12-31)
+
+
+### Bug Fixes
+
+* update biome schema version and linter rules ([55a53f7](https://github.com/UniPro-tech/hofu-2026/commit/55a53f7cc1618cf4ea8908ec43023dfc92abdbbe))
+
 ## [1.1.6](https://github.com/UniPro-tech/hofu-2026/compare/v1.1.5...v1.1.6) (2026-12-31)
 
 
